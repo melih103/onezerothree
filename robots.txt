@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Alan adı belli olunca aşağıdaki satırı açın:
+# Sitemap: https://ALANADINIZ/sitemap.xml

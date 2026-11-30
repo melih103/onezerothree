@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>OneZeroThree Studio | Web Sitesi, Sosyal Medya Yönetimi ve SEO</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Web sitesi kurulumu, sosyal medya yönetimi, sosyal medya desteği ve SEO hizmetleri. İşletmenize özel ana sayfa taslağını 48 saatte ücretsiz hazırlıyorum.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#14213D">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="OneZeroThree Studio">
+<meta property="og:title" content="OneZeroThree Studio | Tasarım ve Yazılım Stüdyosu">
+<meta property="og:description" content="Web sitesi, sosyal medya yönetimi ve SEO. İşletmenize özel ana sayfa taslağı 48 saatte, ücretsiz.">
+<!-- ALAN ADI: Site yayına girince aşağıdaki iki satırın başındaki ve sonundaki yorum işaretlerini kaldırıp kendi adresinizi yazın.
+<link rel="canonical" href="https://ALANADINIZ/">
+<meta property="og:url" content="https://ALANADINIZ/">
+-->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314213D'/%3E%3Ctext x='32' y='41' font-family='Arial,sans-serif' font-size='24' font-weight='700' fill='%23F7F5F0' text-anchor='middle'%3E103%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "OneZeroThree Studio",
+  "description": "Web sitesi kurulumu, sosyal medya yönetimi, sosyal medya desteği ve SEO hizmetleri.",
+  "telephone": "+905348353569",
+  "founder": { "@type": "Person", "name": "Melih Kerem Bayram" },
+  "areaServed": { "@type": "Country", "name": "Türkiye" },
+  "knowsLanguage": "tr"
+}
+</script>
+
+<script>
+/* =========================================================
+   AYARLAR — İletişim bilgilerinizi yalnızca burada değiştirin.
+   whatsapp: ülke koduyla, boşluksuz (örn. 905xxxxxxxxx)
+   eposta:   boş bırakırsanız e-posta satırı sitede gizlenir.
+   ========================================================= */
+window.AYARLAR = {
+  markaAdi: "OneZeroThree Studio",
+  slogan:   "Tasarım ve Yazılım Stüdyosu",
+  adSoyad:  "Melih Kerem Bayram",
+  whatsapp: "905348353569",
+  eposta:   ""
+};
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap">
+
+<style>
+/* Düzen: kırık beyaz zemin üzerinde tek sütunlu akış; ilk ekranda metin + canlı site önizlemesi,
+   fiyatlarda üçlü karşılaştırma ızgarası. Tek (açık) tema bilinçli olarak seçildi. */
+:root{
+  --bg:#F7F5F0;          /* kırık beyaz */
+  --surface:#FFFFFF;
+  --ink:#14213D;         /* koyu lacivert */
+  --ink-2:#4B5672;
+  --line:#E3DFD5;
+  --green:#1D5A42;       /* koyu yeşil */
+  --green-hover:#15452F;
+  --green-soft:#E3EDE6;
+  --navy-band:#14213D;
+  --on-dark:#F7F5F0;
+  --font-display:"Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --font-body:"Figtree", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --radius:14px;
+  --wrap:1120px;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:var(--font-body);font-size:17px;line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3{font-family:var(--font-display);line-height:1.12;margin:0;text-wrap:balance;letter-spacing:-.01em}
+p{margin:0}
+a{color:inherit}
+.wrap{
+  max-width:var(--wrap);margin:0 auto;
+  padding-left:max(20px, env(safe-area-inset-left, 0px));
+  padding-right:max(20px, env(safe-area-inset-right, 0px));
+}
+.eyebrow{font-size:.8rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--green)}
+.section{padding-block:clamp(56px, 8vw, 96px)}
+.section-head{display:grid;gap:12px;max-width:640px;margin-bottom:36px}
+.section-head h2{font-size:clamp(1.8rem, 3.6vw, 2.5rem)}
+.section-head p{color:var(--ink-2)}
+
+/* Düğmeler */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  min-height:52px;padding:0 24px;border-radius:999px;border:2px solid var(--green);
+  background:var(--green);color:#fff;font:600 1rem/1.2 var(--font-body);
+  text-decoration:none;cursor:pointer;transition:background .15s, border-color .15s, transform .15s;
+  text-align:center;
+}
+.btn:hover{background:var(--green-hover);border-color:var(--green-hover)}
+.btn:active{transform:translateY(1px)}
+.btn--ghost{background:transparent;color:var(--green)}
+.btn--ghost:hover{background:var(--green-soft);border-color:var(--green)}
+.btn--light{background:var(--on-dark);color:var(--ink);border-color:var(--on-dark)}
+.btn--light:hover{background:#fff;border-color:#fff}
+.btn--block{width:100%}
+.btn svg{flex:none}
+.link{color:var(--green);font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:6px;min-height:44px}
+.link:hover{text-decoration:underline;text-underline-offset:3px}
+:focus-visible{outline:3px solid #2F7D5C;outline-offset:3px;border-radius:6px}
+
+/* Üst menü */
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top, 0px);z-index:60;background:var(--bg)}
+.top{position:sticky;top:env(safe-area-inset-top, 0px);z-index:50;background:rgba(247,245,240,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.brand-mark{width:36px;height:36px;border-radius:10px;background:var(--ink);color:var(--on-dark);display:grid;place-items:center;font:800 .85rem var(--font-display);flex:none}
+.brand-text{display:grid;line-height:1.15;min-width:0}
+.brand-text b{font-family:var(--font-display);font-size:1.05rem}
+.brand-text span{font-size:.78rem;color:var(--ink-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nav{display:flex;align-items:center;gap:4px}
+.nav a{text-decoration:none;font-weight:500;padding:10px 12px;border-radius:8px;color:var(--ink-2)}
+.nav a:hover{color:var(--ink);background:var(--green-soft)}
+.top .btn{min-height:44px;padding:0 18px;font-size:.95rem}
+@media (max-width: 860px){.nav{display:none}}
+
+/* İlk ekran */
+.hero{padding-block:clamp(40px, 6vw, 80px) clamp(48px, 7vw, 88px)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(32px, 5vw, 64px);align-items:center}
+.hero h1{font-size:clamp(2.15rem, 5vw, 3.6rem);font-weight:800}
+.hero-lead{font-size:clamp(1.05rem, 1.6vw, 1.2rem);color:var(--ink-2);margin-top:20px;max-width:34em}
+.offer{margin-top:32px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.offer .btn{min-height:58px;padding:0 28px;font-size:1.05rem}
+.offer-note{flex:1 1 230px;font-size:.95rem;color:var(--ink-2);border-left:3px solid var(--green);padding-left:14px;line-height:1.5}
+.offer-note b{color:var(--ink)}
+.hero .link{margin-top:14px}
+.hero-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px;padding:0;list-style:none}
+.hero-chips li{font-size:.85rem;font-weight:600;padding:6px 12px;border-radius:999px;background:var(--surface);border:1px solid var(--line)}
+@media (max-width: 900px){.hero-grid{grid-template-columns:1fr}.hero-visual{max-width:560px}}
+
+/* Tarayıcı çerçevesi */
+.browser{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:0 30px 60px -30px rgba(20,33,61,.35), 0 8px 18px -10px rgba(20,33,61,.18);overflow:hidden}
+.browser-bar{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid var(--line);background:#FBFAF7}
+.browser-bar i{width:10px;height:10px;border-radius:50%;background:#DAD5C9;display:block}
+.browser-bar span{margin-left:10px;font-size:.75rem;color:var(--ink-2);background:var(--bg);border-radius:6px;padding:3px 10px;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hero-visual figcaption{font-size:.82rem;color:var(--ink-2);margin-top:12px;text-align:right}
+.hero-visual{margin:0}
+
+/* ---------- Örnek site önizlemeleri (cqw ile ölçeklenir) ---------- */
+.mock{container-type:inline-size;width:100%;font-family:var(--font-body);line-height:1.4}
+.mock *{box-sizing:border-box}
+.mock .m-btn{display:inline-flex;align-items:center;justify-content:center;border-radius:99cqw;font-weight:700;white-space:nowrap}
+
+/* Hero önizlemesi: genel işletme */
+.mk-hero{background:#FFFFFF;color:#14213D}
+.mk-hero .m-nav{display:flex;justify-content:space-between;align-items:center;padding:3.4cqw 5cqw;border-bottom:.25cqw solid #EEE9DF}
+.mk-hero .m-logo{font:800 3.4cqw var(--font-display);display:flex;gap:1.6cqw;align-items:center}
+.mk-hero .m-logo i{width:4.4cqw;height:4.4cqw;border-radius:1.2cqw;background:#1D5A42;display:block}
+.mk-hero .m-links{display:flex;gap:3.4cqw;font-size:2.5cqw;color:#4B5672}
+.mk-hero .m-body{display:grid;grid-template-columns:1.15fr 1fr;gap:4cqw;padding:6cqw 5cqw 4cqw}
+.mk-hero .m-tag{font-size:2.2cqw;font-weight:700;color:#1D5A42;letter-spacing:.08em;text-transform:uppercase}
+.mk-hero .m-h{font:800 4.6cqw/1.1 var(--font-display);margin-top:1.6cqw}
+.mk-hero .m-p{font-size:2.5cqw;color:#4B5672;margin-top:2cqw}
+.mk-hero .m-ctas{display:flex;gap:2cqw;margin-top:3.4cqw;flex-wrap:wrap}
+.mk-hero .m-btn{padding:2cqw 3.6cqw;font-size:2.4cqw}
+.mk-hero .m-wa{background:#1D5A42;color:#fff}
+.mk-hero .m-call{border:.35cqw solid #14213D}
+.mk-hero .m-map{border-radius:2.4cqw;background-color:#E9EFE9;background-image:linear-gradient(#D6E0D7 .3cqw, transparent .3cqw),linear-gradient(90deg,#D6E0D7 .3cqw, transparent .3cqw);background-size:6cqw 6cqw;position:relative;min-height:30cqw}
+.mk-hero .m-map::after{content:"";position:absolute;left:46%;top:36%;width:5cqw;height:5cqw;background:#C2412D;border-radius:50% 50% 50% 0;transform:rotate(-45deg);box-shadow:0 .8cqw 1.4cqw rgba(0,0,0,.25)}
+.mk-hero .m-map span{position:absolute;left:3cqw;bottom:3cqw;background:#fff;border-radius:1.4cqw;padding:1.4cqw 2.2cqw;font-size:2.2cqw;font-weight:700}
+.mk-hero .m-svc{display:grid;grid-template-columns:repeat(3,1fr);gap:2.4cqw;padding:0 5cqw 5cqw}
+.mk-hero .m-svc div{border:.25cqw solid #EEE9DF;border-radius:2cqw;padding:2.6cqw;font-size:2.3cqw}
+.mk-hero .m-svc b{display:block;font-size:2.6cqw;margin-bottom:.8cqw}
+.mk-hero .m-svc i{display:block;height:1.2cqw;width:70%;background:#EEE9DF;border-radius:1cqw;margin-top:1cqw}
+
+/* Kafe: koyu kahve, ortalanmış, menü odaklı */
+.mk-cafe{background:#2A1C15;color:#F4E6D2}
+.mk-cafe .m-nav{display:flex;justify-content:space-between;align-items:center;padding:3.6cqw 5cqw}
+.mk-cafe .m-logo{font:700 3.8cqw "Bricolage Grotesque", serif;letter-spacing:.02em}
+.mk-cafe .m-links{display:flex;gap:3.6cqw;font-size:2.6cqw;opacity:.8}
+.mk-cafe .m-hero{text-align:center;padding:7cqw 6cqw 6cqw;background:radial-gradient(60cqw 30cqw at 50% 0%, #4A3022, transparent)}
+.mk-cafe .m-tag{font-size:2.3cqw;letter-spacing:.2em;text-transform:uppercase;color:#E59A4A}
+.mk-cafe .m-h{font:800 8.4cqw/1 var(--font-display);margin-top:2cqw}
+.mk-cafe .m-p{font-size:2.8cqw;opacity:.8;margin-top:2.4cqw}
+.mk-cafe .m-ctas{display:flex;gap:2.4cqw;justify-content:center;margin-top:4.4cqw}
+.mk-cafe .m-menu-btn{background:#E59A4A;color:#2A1C15;padding:2.6cqw 6cqw;font-size:3cqw}
+.mk-cafe .m-dir{border:.35cqw solid #F4E6D2;padding:2.6cqw 4.4cqw;font-size:3cqw}
+.mk-cafe .m-menu{margin:0 5cqw;background:#F4E6D2;color:#2A1C15;border-radius:3cqw;padding:4.6cqw 5cqw;display:grid;grid-template-columns:1fr 1fr;gap:3cqw 6cqw}
+.mk-cafe .m-menu h4{grid-column:1/-1;margin:0;font:800 4cqw var(--font-display);display:flex;justify-content:space-between;align-items:baseline}
+.mk-cafe .m-menu h4 small{font:600 2.3cqw var(--font-body);color:#8A5A33}
+.mk-cafe .m-col b{display:block;font-size:2.3cqw;letter-spacing:.14em;text-transform:uppercase;color:#8A5A33;margin-bottom:1.4cqw}
+.mk-cafe .m-row{display:flex;gap:1.4cqw;font-size:2.8cqw;padding:.9cqw 0;align-items:baseline}
+.mk-cafe .m-row span:nth-child(2){flex:1;border-bottom:.3cqw dotted #B89A7C;transform:translateY(-.6cqw)}
+.mk-cafe .m-foot{display:flex;justify-content:space-between;padding:4.4cqw 5cqw 5cqw;font-size:2.5cqw;opacity:.85}
+
+/* Danışmanlık: açık zemin, ikiye bölünmüş, görüşme formu odaklı */
+.mk-cons{background:#FBF7F3;color:#2A1F25}
+.mk-cons .m-nav{display:flex;justify-content:space-between;align-items:center;padding:3.4cqw 5cqw;border-bottom:.25cqw solid #EADFD8}
+.mk-cons .m-logo{font:700 3.3cqw var(--font-display);display:flex;align-items:center;gap:1.6cqw}
+.mk-cons .m-logo i{width:3.6cqw;height:3.6cqw;border:.6cqw solid #6B2440;border-radius:50%;display:block}
+.mk-cons .m-links{display:flex;gap:3.4cqw;font-size:2.4cqw;color:#6E5D65}
+.mk-cons .m-body{display:grid;grid-template-columns:1.1fr 1fr;gap:5cqw;padding:6cqw 5cqw 6cqw}
+.mk-cons .m-tag{font-size:2.2cqw;font-weight:700;color:#6B2440;letter-spacing:.1em;text-transform:uppercase}
+.mk-cons .m-h{font:700 5.8cqw/1.1 var(--font-display);margin-top:1.8cqw}
+.mk-cons .m-p{font-size:2.5cqw;color:#6E5D65;margin-top:2cqw}
+.mk-cons .m-list{margin-top:3.4cqw;display:grid;gap:1.6cqw}
+.mk-cons .m-list div{display:flex;align-items:center;gap:1.8cqw;font-size:2.6cqw;font-weight:600}
+.mk-cons .m-list div::before{content:"";width:1.6cqw;height:1.6cqw;background:#6B2440;border-radius:.4cqw;flex:none}
+.mk-cons .m-form{background:#fff;border:.25cqw solid #EADFD8;border-radius:2.6cqw;padding:4cqw;box-shadow:0 2cqw 5cqw -3cqw rgba(107,36,64,.35)}
+.mk-cons .m-form b{font:700 3.2cqw var(--font-display);display:block;margin-bottom:2.4cqw}
+.mk-cons .m-field{border:.25cqw solid #E3D7D0;border-radius:1.4cqw;padding:1.8cqw 2.2cqw;font-size:2.3cqw;color:#9A8890;margin-bottom:1.8cqw}
+.mk-cons .m-slots-label{font-size:2.2cqw;font-weight:700;color:#6E5D65;margin:2.4cqw 0 1.4cqw}
+.mk-cons .m-slots{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4cqw}
+.mk-cons .m-slots span{border:.25cqw solid #E3D7D0;border-radius:1.2cqw;padding:1.4cqw 0;text-align:center;font-size:2.2cqw;font-weight:600}
+.mk-cons .m-slots span.on{background:#6B2440;border-color:#6B2440;color:#fff}
+.mk-cons .m-req{background:#6B2440;color:#fff;width:100%;padding:2.4cqw;font-size:2.7cqw;margin-top:3cqw;border-radius:1.6cqw!important}
+.mk-cons .m-band{display:grid;grid-template-columns:repeat(3,1fr);border-top:.25cqw solid #EADFD8}
+.mk-cons .m-band div{padding:3.6cqw 5cqw;font-size:2.3cqw;color:#6E5D65;border-right:.25cqw solid #EADFD8}
+.mk-cons .m-band div:last-child{border-right:0}
+.mk-cons .m-band b{display:block;color:#2A1F25;font-size:2.6cqw}
+
+/* Teknik servis: siyah-sarı, telefon odaklı */
+.mk-tech{background:#121519;color:#F2F2F0}
+.mk-tech .m-strip{background:#FFC629;color:#121519;display:flex;justify-content:space-between;align-items:center;padding:2.2cqw 5cqw;font-size:2.5cqw;font-weight:700}
+.mk-tech .m-nav{display:flex;justify-content:space-between;align-items:center;padding:3.6cqw 5cqw}
+.mk-tech .m-logo{font:800 3.6cqw var(--font-display);text-transform:uppercase;letter-spacing:.04em}
+.mk-tech .m-logo em{font-style:normal;color:#FFC629}
+.mk-tech .m-links{display:flex;gap:3.4cqw;font-size:2.4cqw;opacity:.75}
+.mk-tech .m-hero{padding:4cqw 5cqw 5cqw;display:grid;gap:3cqw}
+.mk-tech .m-h{font:800 7.6cqw/1 var(--font-display);text-transform:uppercase}
+.mk-tech .m-h span{color:#FFC629}
+.mk-tech .m-p{font-size:2.7cqw;opacity:.75;max-width:70cqw}
+.mk-tech .m-call{background:#FFC629;color:#121519;padding:3.6cqw;font-size:4.2cqw;border-radius:2cqw!important;gap:2.4cqw;width:100%}
+.mk-tech .m-call i{width:4.6cqw;height:4.6cqw;border-radius:50%;background:#121519;display:block;position:relative}
+.mk-tech .m-call i::after{content:"";position:absolute;inset:1.3cqw;border-radius:50%;background:#FFC629}
+.mk-tech .m-num{font-size:2.6cqw;text-align:center;opacity:.7;margin-top:-1cqw}
+.mk-tech .m-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2cqw;padding:0 5cqw}
+.mk-tech .m-grid div{background:#1D2228;border-radius:2cqw;padding:3cqw 2cqw;text-align:center;font-size:2.4cqw;font-weight:600}
+.mk-tech .m-grid i{display:block;width:7cqw;height:7cqw;margin:0 auto 1.6cqw;border-radius:1.6cqw;border:.5cqw solid #FFC629}
+.mk-tech .m-grid div:nth-child(2) i{border-radius:50%}
+.mk-tech .m-grid div:nth-child(3) i{border-radius:.6cqw;box-shadow:inset 0 -2cqw 0 #2C333B}
+.mk-tech .m-grid div:nth-child(4) i{border-radius:50% 50% .6cqw .6cqw}
+.mk-tech .m-foot{display:flex;justify-content:space-between;gap:3cqw;padding:4.4cqw 5cqw 5cqw;font-size:2.4cqw;opacity:.7}
+
+/* Hizmetler */
+.services{display:grid;grid-template-columns:repeat(2, minmax(0,1fr));gap:20px}
+.svc{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.svc-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+.svc h3{font-size:1.4rem}
+.svc-icon{width:44px;height:44px;border-radius:12px;background:var(--green-soft);display:grid;place-items:center;color:var(--green);flex:none}
+.svc p{color:var(--ink-2)}
+.svc .note{font-size:.9rem;color:var(--ink-2);background:var(--bg);border-radius:10px;padding:10px 12px}
+.svc .link{margin-top:auto}
+.pill{display:inline-block;font-size:.78rem;font-weight:700;padding:5px 10px;border-radius:999px;background:var(--bg);border:1px solid var(--line);color:var(--ink);white-space:nowrap}
+.pill--green{background:var(--green-soft);border-color:transparent;color:var(--green)}
+@media (max-width: 760px){.services{grid-template-columns:1fr}.svc{padding:22px}}
+
+/* Fiyatlar */
+#fiyatlar{background:var(--surface);border-block:1px solid var(--line)}
+.free{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:28px;align-items:center;background:var(--green-soft);border-radius:var(--radius);padding:28px 32px;margin-bottom:24px}
+.free .price-big{font:800 2.6rem/1 var(--font-display);color:var(--green);font-variant-numeric:tabular-nums}
+.free h3{font-size:1.35rem}
+.free p{color:var(--ink-2);margin-top:4px}
+@media (max-width: 820px){.free{grid-template-columns:1fr;gap:14px;padding:24px}}
+
+.plans{display:grid;grid-template-columns:repeat(3, minmax(0,1fr));gap:20px}
+.plan{border:1px solid var(--line);border-radius:var(--radius);padding:28px;display:flex;flex-direction:column;gap:18px;background:var(--bg);min-width:0}
+.plan h3{font-size:1.35rem}
+.plan .price{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.amount{font:800 2.3rem/1 var(--font-display);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.per{font-size:.9rem;color:var(--ink-2);font-weight:600}
+.feat{list-style:none;margin:0;padding:0;display:grid;gap:10px;flex:1}
+.feat li{display:grid;grid-template-columns:20px minmax(0,1fr);gap:10px;align-items:start}
+.feat li::before{content:"";width:18px;height:18px;margin-top:4px;border-radius:50%;background:var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-6.5' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
+.feat small{display:block;color:var(--ink-2);font-size:.85rem}
+.plan-for{font-size:.9rem;color:var(--ink-2);margin-top:-8px}
+@media (max-width: 900px){.plans{grid-template-columns:1fr}}
+
+.monthly{margin-top:24px;background:var(--navy-band);color:var(--on-dark);border-radius:var(--radius);padding:28px 32px;display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:28px;align-items:center}
+.monthly h3{font-size:1.35rem}
+.monthly ul{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 20px;color:#C9D0DE}
+.monthly li::before{content:"✓ ";color:#8FD1B0;font-weight:700}
+.monthly .amount{color:var(--on-dark)}
+.monthly .per{color:#C9D0DE}
+@media (max-width: 820px){.monthly{grid-template-columns:1fr;gap:16px;padding:24px}}
+
+.extras{margin-top:40px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:32px;align-items:start}
+.extras h3{font-size:1.25rem}
+.extras p{color:var(--ink-2);margin-top:8px;font-size:.95rem}
+.extra-list{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.extra-list li{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 20px;border-bottom:1px solid var(--line)}
+.extra-list li:last-child{border-bottom:0}
+.extra-list b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.extra-list span small{display:block;color:var(--ink-2);font-size:.82rem}
+.price-note{margin-top:28px;font-size:.92rem;color:var(--ink-2);max-width:760px}
+@media (max-width: 820px){.extras{grid-template-columns:1fr;gap:16px}}
+
+/* Örnekler */
+.examples{display:grid;grid-template-columns:repeat(3, minmax(0,1fr));gap:22px}
+.ex{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .2s, box-shadow .2s;min-width:0}
+.ex:hover{transform:translateY(-3px);box-shadow:0 22px 40px -26px rgba(20,33,61,.45)}
+.ex:focus-visible{outline:3px solid #2F7D5C;outline-offset:3px}
+.ex-thumb{aspect-ratio:4/3.1;max-width:100%;overflow:hidden;position:relative;border-bottom:1px solid var(--line)}
+.ex-thumb .pill{position:absolute;top:12px;left:12px;z-index:2;background:rgba(255,255,255,.95)}
+.ex-info{padding:18px 20px 20px;display:grid;gap:4px}
+.ex-info h3{font-size:1.15rem}
+.ex-info p{font-size:.92rem;color:var(--ink-2)}
+.ex-info .link{min-height:0;margin-top:8px}
+@media (max-width: 900px){.examples{grid-template-columns:1fr;max-width:520px}}
+
+dialog.preview{border:0;padding:0;border-radius:18px;width:min(980px, calc(100vw - 32px));max-height:calc(100dvh - 32px);background:var(--surface);color:var(--ink);box-shadow:0 40px 80px -30px rgba(0,0,0,.5);overflow:hidden}
+dialog.preview::backdrop{background:rgba(20,33,61,.62);backdrop-filter:blur(3px)}
+dialog.preview[open]{display:flex;flex-direction:column}
+.dlg-head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 16px 14px 22px;border-bottom:1px solid var(--line)}
+.dlg-head h3{font-size:1.1rem}
+.dlg-head p{font-size:.85rem;color:var(--ink-2)}
+.dlg-close{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--bg);cursor:pointer;display:grid;place-items:center;color:var(--ink);flex:none}
+.dlg-close:hover{background:var(--green-soft)}
+.dlg-body{overflow:auto;flex:1;background:var(--bg);padding:18px}
+.dlg-body .mock-holder{min-width:560px;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.dlg-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 22px;border-top:1px solid var(--line)}
+.dlg-foot p{font-size:.9rem;color:var(--ink-2);flex:1 1 240px}
+
+/* Süreç */
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3, minmax(0,1fr));gap:20px;counter-reset:s}
+.steps li{counter-increment:s;padding:26px;border-radius:var(--radius);background:var(--surface);border:1px solid var(--line);display:grid;gap:10px;align-content:start}
+.steps li::before{content:counter(s);width:40px;height:40px;border-radius:50%;background:var(--ink);color:var(--on-dark);display:grid;place-items:center;font:700 1rem var(--font-display)}
+.steps h3{font-size:1.2rem}
+.steps p{color:var(--ink-2);font-size:.96rem}
+@media (max-width: 820px){.steps{grid-template-columns:1fr}}
+
+/* İletişim */
+#iletisim{background:var(--navy-band);color:var(--on-dark)}
+#iletisim .section-head p{color:#C9D0DE}
+#iletisim .eyebrow{color:#8FD1B0}
+.contact{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:start}
+.choices{border:0;margin:0;padding:0;display:grid;grid-template-columns:repeat(2, minmax(0,1fr));gap:12px}
+.choices legend{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.choice{position:relative}
+.choice input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.choice label{display:flex;align-items:center;gap:12px;min-height:60px;padding:14px 16px;border-radius:12px;border:1.5px solid rgba(247,245,240,.22);background:rgba(247,245,240,.04);cursor:pointer;font-weight:600;transition:border-color .15s, background .15s}
+.choice label::before{content:"";width:20px;height:20px;border-radius:50%;border:2px solid rgba(247,245,240,.55);flex:none;box-sizing:border-box}
+.choice input:checked + label{border-color:#8FD1B0;background:rgba(143,209,176,.12)}
+.choice input:checked + label::before{border:6px solid #8FD1B0}
+.choice input:focus-visible + label{outline:3px solid #8FD1B0;outline-offset:2px}
+.choice label small{display:block;font-weight:400;font-size:.82rem;color:#C9D0DE}
+.subchoices{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;padding:6px 0 2px}
+.subchoices button{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid rgba(247,245,240,.3);background:transparent;color:var(--on-dark);font:600 .92rem var(--font-body);cursor:pointer}
+.subchoices button[aria-pressed="true"]{background:var(--on-dark);color:var(--ink);border-color:var(--on-dark)}
+.send{background:rgba(247,245,240,.06);border:1px solid rgba(247,245,240,.16);border-radius:var(--radius);padding:24px;display:grid;gap:16px}
+.send-label{font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#C9D0DE}
+.send blockquote{margin:0;background:#E7F5DF;color:#16241B;border-radius:12px 12px 12px 2px;padding:14px 16px;font-size:.98rem;line-height:1.5}
+.send .btn{background:#2E8B62;border-color:#2E8B62;min-height:56px;font-size:1.05rem}
+.send .btn:hover{background:#25734F;border-color:#25734F}
+.direct{display:grid;gap:10px;padding-top:6px;border-top:1px solid rgba(247,245,240,.14)}
+.direct-row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.direct-row span{font-size:.85rem;color:#C9D0DE}
+.direct-row a{color:var(--on-dark);font-weight:600;text-decoration:none;user-select:all;word-break:break-all}
+.direct-row a:hover{text-decoration:underline}
+.copy{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid rgba(247,245,240,.3);background:transparent;color:var(--on-dark);font:600 .85rem var(--font-body);cursor:pointer}
+.copy:hover{background:rgba(247,245,240,.1)}
+@media (max-width: 900px){.contact{grid-template-columns:1fr}}
+@media (max-width: 520px){.choices{grid-template-columns:1fr}}
+
+footer{background:var(--navy-band);color:#9AA5BC;border-top:1px solid rgba(247,245,240,.12);font-size:.88rem}
+footer .wrap{padding-block:24px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* Mobil sabit düğme */
+.mobile-cta{display:none}
+@media (max-width: 760px){
+  body{font-size:16px}
+  .mobile-cta{display:block;position:fixed;left:0;right:0;bottom:0;z-index:40;background:rgba(247,245,240,.97);border-top:1px solid var(--line);
+    padding:10px max(16px, env(safe-area-inset-right, 0px)) calc(10px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px));
+    transition:transform .25s}
+  .mobile-cta.is-hidden{transform:translateY(110%)}
+  footer .wrap{padding-bottom:96px}
+  .top .btn span.long{display:none}
+}
+@media (min-width: 761px){.top .btn span.short{display:none}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#ust" aria-label="Sayfanın başına dön">
+      <span class="brand-mark">103</span>
+      <span class="brand-text"><b data-ayar="markaAdi">OneZeroThree Studio</b><span data-ayar="slogan">Tasarım ve Yazılım Stüdyosu</span></span>
+    </a>
+    <nav class="nav" aria-label="Sayfa bölümleri">
+      <a href="#hizmetler">Hizmetler</a>
+      <a href="#fiyatlar">Fiyatlar</a>
+      <a href="#ornekler">Örnekler</a>
+      <a href="#surec">Süreç</a>
+    </nav>
+    <a class="btn" href="#iletisim"><span class="long">Teklif al</span><span class="short">İletişim</span></a>
+  </div>
+</header>
+
+<main id="ust">
+
+<!-- 1. İLK EKRAN -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Web sitesi · Sosyal medya · SEO</p>
+      <h1 style="margin-top:14px">İşletmeniz için web sitesi, sosyal medya yönetimi ve SEO</h1>
+      <p class="hero-lead">Web sitenizi kuruyor, sosyal medya hesaplarınızı yönetiyor ve müşterilerinizin sizi arama sonuçlarında bulmasına yardımcı oluyorum.</p>
+      <div class="offer">
+        <a class="btn" data-wa="taslak" href="#iletisim" target="_blank" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+          Ücretsiz site taslağımı iste
+        </a>
+        <p class="offer-note">İşletmenize özel ana sayfa önizlemesini <b>48 saatte</b> hazırlıyorum. Ücretsizdir, satın alma yükümlülüğü yoktur.</p>
+      </div>
+      <a class="link" href="#fiyatlar">Hizmetleri ve fiyatları incele <span aria-hidden="true">→</span></a>
+      <ul class="hero-chips" aria-label="Fiyat özeti">
+        <li>Ücretsiz taslak: 0 TL</li>
+        <li>Web sitesi: 2.990 TL'den başlayan paketler</li>
+        <li>Aylık seçenek: 499 TL/ay</li>
+      </ul>
+    </div>
+
+    <figure class="hero-visual">
+      <div class="browser">
+        <div class="browser-bar"><i></i><i></i><i></i><span>Ana sayfa önizlemesi</span></div>
+        <div class="mock mk-hero" aria-label="Örnek işletme ana sayfası önizlemesi" role="img">
+          <div class="m-nav"><div class="m-logo"><i></i>İşletme Adınız</div><div class="m-links"><span>Hizmetler</span><span>Hakkımızda</span><span>İletişim</span></div></div>
+          <div class="m-body">
+            <div>
+              <div class="m-tag">Hoş geldiniz</div>
+              <div class="m-h">Hizmetleriniz, konumunuz ve iletişim bilgileriniz tek sayfada</div>
+              <div class="m-p">Müşteriniz telefondan girer, ne yaptığınızı görür ve tek dokunuşla size ulaşır.</div>
+              <div class="m-ctas"><span class="m-btn m-wa">WhatsApp'tan yaz</span><span class="m-btn m-call">Hemen ara</span></div>
+            </div>
+            <div class="m-map"><span>Yol tarifi al</span></div>
+          </div>
+          <div class="m-svc">
+            <div><b>Hizmet 1</b>Kısa açıklama<i></i></div>
+            <div><b>Hizmet 2</b>Kısa açıklama<i></i></div>
+            <div><b>Hizmet 3</b>Kısa açıklama<i></i></div>
+          </div>
+        </div>
+      </div>
+      <figcaption>Örnek tasarım · Taslağınız işletmenizin bilgileriyle hazırlanır.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 2. HİZMETLERİM -->
+<section class="section" id="hizmetler" style="padding-top:clamp(24px,4vw,48px)">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Hizmetlerim</p>
+      <h2>Tek başına ya da birlikte alabileceğiniz dört hizmet</h2>
+      <p>Yalnızca ihtiyacınız olanı seçin. Her hizmet için doğrudan bana yazabilirsiniz.</p>
+    </div>
+    <div class="services">
+      <article class="svc">
+        <div class="svc-head">
+          <span class="svc-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></svg></span>
+          <span class="pill pill--green">2.990 TL'den başlar</span>
+        </div>
+        <h3>Web sitesi kurulumu</h3>
+        <p>İşletmenin hizmetlerini, iletişim bilgilerini ve konumunu bir araya getiren, telefonda rahat kullanılan siteler hazırlıyorum.</p>
+        <a class="link" href="#fiyatlar">Web sitesi paketlerini gör <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="svc">
+        <div class="svc-head">
+          <span class="svc-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg></span>
+          <span class="pill">İhtiyaca göre teklif</span>
+        </div>
+        <h3>Sosyal medya yönetimi</h3>
+        <p>İşletme adına içerik takvimi hazırlıyor, gönderi ve hikâyeleri planlıyor, onaylanan içerikleri yayımlıyorum.</p>
+        <a class="link" data-wa="yonetim" href="#iletisim" target="_blank" rel="noopener">Yönetim için teklif al <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="svc">
+        <div class="svc-head">
+          <span class="svc-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><circle cx="12" cy="12" r="3"/></svg></span>
+          <span class="pill">İhtiyaca göre teklif</span>
+        </div>
+        <h3>Sosyal medya desteği</h3>
+        <p>Hesabını kendi yönetmek isteyen işletmelere profil düzenleme, içerik fikirleri ve paylaşım şablonları konusunda yardımcı oluyorum.</p>
+        <a class="link" data-wa="destek" href="#iletisim" target="_blank" rel="noopener">Hesabım için destek al <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="svc">
+        <div class="svc-head">
+          <span class="svc-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></span>
+          <span class="pill">İhtiyaca göre teklif</span>
+        </div>
+        <h3>SEO</h3>
+        <p>Mevcut web sitesini inceliyor, sayfa başlıklarını, içerikleri ve teknik yapıyı işletmenin sunduğu hizmetlere göre iyileştiriyorum.</p>
+        <p class="note">Profesyonel web sitesi paketindeki SEO kurulumu, site yayına hazırlanırken yapılan tek seferlik başlangıç çalışmasıdır. Düzenli SEO çalışması için ayrıca teklif hazırlıyorum.</p>
+        <a class="link" data-wa="seo" href="#iletisim" target="_blank" rel="noopener">Sitem için SEO teklifi al <span aria-hidden="true">→</span></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 3. WEB SİTESİ FİYATLARI -->
+<section class="section" id="fiyatlar">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Web sitesi fiyatları</p>
+      <h2>Önce ücretsiz taslağı görün, sonra paketinizi seçin</h2>
+      <p>Paketler tek seferlik ücretlidir. Kurulum ücreti ödemek istemezseniz aylık seçeneğe bakabilirsiniz.</p>
+    </div>
+
+    <div class="free">
+      <div class="price-big">0 TL</div>
+      <div>
+        <h3>Ücretsiz Taslak</h3>
+        <p>48 saatte işletmenize özel ana sayfa önizlemesi. Beğenmezseniz hiçbir yükümlülüğünüz yok.</p>
+      </div>
+      <a class="btn" data-wa="taslak" href="#iletisim" target="_blank" rel="noopener">Ücretsiz taslağımı iste</a>
+    </div>
+
+    <div class="plans">
+      <article class="plan">
+        <h3>Mini</h3>
+        <p class="plan-for">Tek sayfada derli toplu bir site</p>
+        <p class="price"><span class="amount">2.990 TL</span><span class="per">tek seferlik</span></p>
+        <ul class="feat">
+          <li>Tek sayfalık web sitesi</li>
+          <li>Hizmetler</li>
+          <li>Harita</li>
+          <li>Telefon ve WhatsApp butonu</li>
+        </ul>
+        <a class="btn btn--ghost btn--block" data-wa="mini" href="#iletisim" target="_blank" rel="noopener">Mini paket için yaz</a>
+      </article>
+      <article class="plan">
+        <h3>Standart</h3>
+        <p class="plan-for">Birkaç sayfa ve iletişim formu</p>
+        <p class="price"><span class="amount">5.990 TL</span><span class="per">tek seferlik</span></p>
+        <ul class="feat">
+          <li>4–5 sayfalık web sitesi</li>
+          <li>İletişim formu</li>
+          <li>İşletmenizin Google yorumlarının sitede gösterilmesi</li>
+        </ul>
+        <a class="btn btn--ghost btn--block" data-wa="standart" href="#iletisim" target="_blank" rel="noopener">Standart paket için yaz</a>
+      </article>
+      <article class="plan">
+        <h3>Profesyonel</h3>
+        <p class="plan-for">Standart paket, blog ve başlangıç SEO'su</p>
+        <p class="price"><span class="amount">8.990 TL</span><span class="per">tek seferlik</span></p>
+        <ul class="feat">
+          <li>Standart paketin tamamı</li>
+          <li>Blog</li>
+          <li>SEO kurulumu<small>Tek seferlik başlangıç çalışması</small></li>
+          <li>Google Haritalar kaydının düzenlenmesi</li>
+        </ul>
+        <a class="btn btn--ghost btn--block" data-wa="profesyonel" href="#iletisim" target="_blank" rel="noopener">Profesyonel paket için yaz</a>
+      </article>
+    </div>
+
+    <div class="monthly">
+      <div>
+        <h3>Aylık seçenek</h3>
+        <ul>
+          <li>Kurulum ücreti yok</li>
+          <li>Alan adı, barındırma ve bakım dahil</li>
+        </ul>
+      </div>
+      <p class="price" style="display:flex;align-items:baseline;gap:8px"><span class="amount">499 TL</span><span class="per">/ay</span></p>
+      <a class="btn btn--light" data-wa="aylik" href="#iletisim" target="_blank" rel="noopener">Aylık seçenek için yaz</a>
+    </div>
+
+    <div class="extras">
+      <div>
+        <h3>İsteğe bağlı ek hizmetler</h3>
+        <p>Sitenize sonradan da ekleyebileceğiniz tek seferlik çalışmalar.</p>
+      </div>
+      <ul class="extra-list">
+        <li><span>Online randevu<small>tek seferlik</small></span><b>990 TL</b></li>
+        <li><span>İkinci dil<small>tek seferlik</small></span><b>1.490 TL</b></li>
+        <li><span>Logo<small>tek seferlik</small></span><b>990 TL</b></li>
+      </ul>
+    </div>
+
+    <p class="price-note">Düzenli SEO çalışması ve sosyal medya yönetimi web sitesi paketlerine dahil değildir. Bu hizmetler için ihtiyacınıza göre ayrı teklif hazırlıyorum.</p>
+  </div>
+</section>
+
+<!-- 4. ÖRNEK TASARIMLAR -->
+<section class="section" id="ornekler">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Örnek tasarımlar</p>
+      <h2>Her site, müşterinin yapmak istediği işi öne çıkarır</h2>
+      <p>Aşağıdakiler kurgusal işletmeler için hazırladığım örnek ana sayfalar. Büyütmek için bir karta dokunun.</p>
+    </div>
+    <div class="examples">
+      <button class="ex" type="button" data-mock="cafe" data-title="Kafe" data-desc="Öne çıkan iş: menüyü görmek" data-msg="ornekKafe">
+        <div class="ex-thumb"><span class="pill">Örnek tasarım</span><div class="mock-slot"></div></div>
+        <div class="ex-info"><h3>Kafe</h3><p>Öne çıkan iş: menüyü görmek</p><span class="link">Büyük önizlemeyi aç →</span></div>
+      </button>
+      <button class="ex" type="button" data-mock="cons" data-title="Danışmanlık ofisi" data-desc="Öne çıkan iş: görüşme talep etmek" data-msg="ornekDanisma">
+        <div class="ex-thumb"><span class="pill">Örnek tasarım</span><div class="mock-slot"></div></div>
+        <div class="ex-info"><h3>Danışmanlık ofisi</h3><p>Öne çıkan iş: görüşme talep etmek</p><span class="link">Büyük önizlemeyi aç →</span></div>
+      </button>
+      <button class="ex" type="button" data-mock="tech" data-title="Teknik servis" data-desc="Öne çıkan iş: telefonla aramak" data-msg="ornekServis">
+        <div class="ex-thumb"><span class="pill">Örnek tasarım</span><div class="mock-slot"></div></div>
+        <div class="ex-info"><h3>Teknik servis</h3><p>Öne çıkan iş: telefonla aramak</p><span class="link">Büyük önizlemeyi aç →</span></div>
+      </button>
+    </div>
+  </div>
+</section>
+
+<template id="mock-cafe">
+  <div class="mock mk-cafe">
+    <div class="m-nav"><div class="m-logo">Örnek Kafe</div><div class="m-links"><span>Menü</span><span>Konum</span><span>Saatler</span></div></div>
+    <div class="m-hero">
+      <div class="m-tag">Kahve · Tatlı · Kahvaltı</div>
+      <div class="m-h">Bugün ne içiyoruz?</div>
+      <div class="m-p">Menünün tamamı aşağıda. Gelmeden önce göz atın.</div>
+      <div class="m-ctas"><span class="m-btn m-menu-btn">Menüyü gör</span><span class="m-btn m-dir">Yol tarifi</span></div>
+    </div>
+    <div class="m-menu">
+      <h4>Menü <small>Örnek içerik</small></h4>
+      <div class="m-col"><b>Sıcak içecekler</b>
+        <div class="m-row"><span>Filtre kahve</span><span></span><span>90 ₺</span></div>
+        <div class="m-row"><span>Latte</span><span></span><span>110 ₺</span></div>
+        <div class="m-row"><span>Türk kahvesi</span><span></span><span>80 ₺</span></div>
+      </div>
+      <div class="m-col"><b>Tatlılar</b>
+        <div class="m-row"><span>Cheesecake</span><span></span><span>140 ₺</span></div>
+        <div class="m-row"><span>Brownie</span><span></span><span>120 ₺</span></div>
+        <div class="m-row"><span>Kurabiye</span><span></span><span>60 ₺</span></div>
+      </div>
+    </div>
+    <div class="m-foot"><span>Her gün 08:00–22:00</span><span>Paket servis için WhatsApp</span></div>
+  </div>
+</template>
+
+<template id="mock-cons">
+  <div class="mock mk-cons">
+    <div class="m-nav"><div class="m-logo"><i></i>Örnek Danışmanlık</div><div class="m-links"><span>Hizmetler</span><span>Hakkımızda</span><span>İletişim</span></div></div>
+    <div class="m-body">
+      <div>
+        <div class="m-tag">Ön görüşme</div>
+        <div class="m-h">İlk görüşmenizi birlikte planlayalım</div>
+        <div class="m-p">Konunuzu kısaca yazın, size uygun bir saat seçin. Görüşme öncesinde sizi arayalım.</div>
+        <div class="m-list"><div>Şirket kuruluşu</div><div>Sözleşme süreçleri</div><div>Vergi ve muhasebe soruları</div></div>
+      </div>
+      <div class="m-form">
+        <b>Görüşme talep et</b>
+        <div class="m-field">Ad Soyad</div>
+        <div class="m-field">Telefon</div>
+        <div class="m-field">Konu seçin</div>
+        <div class="m-slots-label">Uygun zaman</div>
+        <div class="m-slots"><span>Pzt 10:00</span><span class="on">Sal 14:00</span><span>Çar 11:00</span></div>
+        <span class="m-btn m-req">Görüşme talep et</span>
+      </div>
+    </div>
+    <div class="m-band">
+      <div><b>Adres</b>Ofis adresi burada</div>
+      <div><b>Çalışma saatleri</b>Hafta içi 09:00–18:00</div>
+      <div><b>Telefon</b>0 (5xx) xxx xx xx</div>
+    </div>
+  </div>
+</template>
+
+<template id="mock-tech">
+  <div class="mock mk-tech">
+    <div class="m-strip"><span>Arıza mı var? Hemen arayın</span><span>0 (5xx) xxx xx xx</span></div>
+    <div class="m-nav"><div class="m-logo">Örnek <em>Teknik</em> Servis</div><div class="m-links"><span>Hizmetler</span><span>Bölgeler</span><span>İletişim</span></div></div>
+    <div class="m-hero">
+      <div class="m-h">Kombi, klima, <span>beyaz eşya</span> arızası</div>
+      <div class="m-p">Arızayı telefonda kısaca anlatın, size uygun ziyaret saatini birlikte belirleyelim.</div>
+      <span class="m-btn m-call"><i></i>Hemen ara</span>
+      <div class="m-num">0 (5xx) xxx xx xx · WhatsApp'tan fotoğraf da gönderebilirsiniz</div>
+    </div>
+    <div class="m-grid">
+      <div><i></i>Kombi</div>
+      <div><i></i>Klima</div>
+      <div><i></i>Çamaşır makinesi</div>
+      <div><i></i>Buzdolabı</div>
+    </div>
+    <div class="m-foot"><span>Hafta içi 09:00–19:00</span><span>Cumartesi 10:00–16:00</span></div>
+  </div>
+</template>
+
+<dialog class="preview" id="previewDialog" aria-labelledby="dlgTitle">
+  <div class="dlg-head">
+    <div><h3 id="dlgTitle">Örnek tasarım</h3><p id="dlgDesc"></p></div>
+    <button class="dlg-close" type="button" id="dlgClose" aria-label="Önizlemeyi kapat">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div class="dlg-body"><div class="mock-holder" id="dlgMock"></div></div>
+  <div class="dlg-foot">
+    <p>Kurgusal bir örnek. Sizin taslağınız işletmenizin kendi bilgileriyle hazırlanır.</p>
+    <a class="btn" id="dlgCta" data-wa="taslak" href="#iletisim" target="_blank" rel="noopener">İşletmem için taslak iste</a>
+  </div>
+</dialog>
+
+<!-- 5. SÜREÇ -->
+<section class="section" id="surec" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Web sitesi süreci</p>
+      <h2>Üç adımda yayına</h2>
+    </div>
+    <ol class="steps">
+      <li><h3>İşletmenizi tanıyorum</h3><p>WhatsApp'tan hizmetlerinizi, konumunuzu ve müşterilerinizin size nasıl ulaştığını konuşuyoruz.</p></li>
+      <li><h3>Ana sayfa taslağınızı 48 saatte hazırlıyorum</h3><p>Taslak ücretsizdir. İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok.</p></li>
+      <li><h3>Devam etmek isterseniz paketi seçip siteyi yayına hazırlıyoruz</h3><p>Mini, Standart, Profesyonel ya da aylık seçenekten size uyanı seçiyorsunuz.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- İLETİŞİM -->
+<section class="section" id="iletisim">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">İletişim</p>
+      <h2>İşletmeniz için neye ihtiyacınız var?</h2>
+      <p>Birini seçin, mesajınız hazır olarak WhatsApp'ta açılsın.</p>
+    </div>
+    <div class="contact">
+      <fieldset class="choices" id="choices">
+        <legend>İhtiyacınızı seçin</legend>
+        <div class="choice"><input type="radio" name="ihtiyac" id="c-taslak" value="taslak" checked><label for="c-taslak"><span>Ücretsiz taslak<small>48 saatte ana sayfa önizlemesi</small></span></label></div>
+        <div class="choice"><input type="radio" name="ihtiyac" id="c-web" value="web"><label for="c-web"><span>Web sitesi paketi<small>Mini, Standart, Profesyonel, aylık</small></span></label></div>
+        <div class="subchoices" id="subchoices" hidden>
+          <button type="button" data-sub="mini" aria-pressed="false">Mini · 2.990 TL</button>
+          <button type="button" data-sub="standart" aria-pressed="false">Standart · 5.990 TL</button>
+          <button type="button" data-sub="profesyonel" aria-pressed="false">Profesyonel · 8.990 TL</button>
+          <button type="button" data-sub="aylik" aria-pressed="false">Aylık · 499 TL/ay</button>
+          <button type="button" data-sub="web" aria-pressed="true">Henüz karar vermedim</button>
+        </div>
+        <div class="choice"><input type="radio" name="ihtiyac" id="c-yonetim" value="yonetim"><label for="c-yonetim"><span>Sosyal medya yönetimi<small>İhtiyaca göre teklif</small></span></label></div>
+        <div class="choice"><input type="radio" name="ihtiyac" id="c-destek" value="destek"><label for="c-destek"><span>Sosyal medya desteği<small>İhtiyaca göre teklif</small></span></label></div>
+        <div class="choice"><input type="radio" name="ihtiyac" id="c-seo" value="seo"><label for="c-seo"><span>SEO<small>İhtiyaca göre teklif</small></span></label></div>
+        <div class="choice"><input type="radio" name="ihtiyac" id="c-karar" value="karar"><label for="c-karar"><span>Birlikte karar verelim<small>Ne gerektiğini konuşalım</small></span></label></div>
+      </fieldset>
+
+      <div class="send">
+        <p class="send-label">WhatsApp'ta açılacak mesaj</p>
+        <blockquote id="msgPreview"></blockquote>
+        <a class="btn btn--block" id="sendBtn" href="#iletisim" target="_blank" rel="noopener">WhatsApp'ta devam et</a>
+        <div class="direct">
+          <div class="direct-row"><span>WhatsApp</span><a id="waText" href="#iletisim" target="_blank" rel="noopener"></a><button class="copy" type="button" data-copy="wa">Kopyala</button></div>
+          <div class="direct-row" id="mailRow" hidden><span>E-posta</span><a id="mailText" href="#iletisim"></a><button class="copy" type="button" data-copy="mail">Kopyala</button></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span><b data-ayar="markaAdi">OneZeroThree Studio</b> · <span data-ayar="slogan">Tasarım ve Yazılım Stüdyosu</span></span>
+    <span><span data-ayar="adSoyad">Melih Kerem Bayram</span> · Web sitesi, sosyal medya yönetimi ve SEO</span>
+  </div>
+</footer>
+
+<div class="mobile-cta" id="mobileCta">
+  <a class="btn btn--block" data-wa="taslak" href="#iletisim" target="_blank" rel="noopener">Ücretsiz site taslağımı iste</a>
+</div>
+
+<script>
+(function(){
+  var A = window.AYARLAR || {};
+  var numara = String(A.whatsapp || "").replace(/\D/g, "");
+  var eposta = String(A.eposta || "").trim();
+
+  /* Her düğmenin WhatsApp mesajı */
+  var MESAJLAR = {
+    taslak:      "Merhaba, işletmem için 48 saatte hazırladığınız ücretsiz ana sayfa taslağını görmek istiyorum.",
+    web:         "Merhaba, işletmem için web sitesi paketleriniz hakkında bilgi almak istiyorum.",
+    mini:        "Merhaba, 2.990 TL tutarındaki Mini web sitesi paketi hakkında bilgi almak istiyorum.",
+    standart:    "Merhaba, 5.990 TL tutarındaki Standart web sitesi paketi hakkında bilgi almak istiyorum.",
+    profesyonel: "Merhaba, 8.990 TL tutarındaki Profesyonel web sitesi paketi hakkında bilgi almak istiyorum.",
+    aylik:       "Merhaba, kurulum ücreti olmayan 499 TL/ay web sitesi seçeneği hakkında bilgi almak istiyorum.",
+    yonetim:     "Merhaba, işletmemin sosyal medya hesaplarının yönetimi için teklif almak istiyorum.",
+    destek:      "Merhaba, hesabımı kendim yönetiyorum. Profil düzeni ve içerik planı konusunda destek almak istiyorum.",
+    seo:         "Merhaba, mevcut web sitem için SEO teklifi almak istiyorum.",
+    karar:       "Merhaba, işletmem için hangi hizmete ihtiyacım olduğuna birlikte karar vermek istiyorum.",
+    ornekKafe:    "Merhaba, sitenizdeki kafe örneğini gördüm. İşletmem için ücretsiz ana sayfa taslağı istiyorum.",
+    ornekDanisma: "Merhaba, sitenizdeki danışmanlık ofisi örneğini gördüm. İşletmem için ücretsiz ana sayfa taslağı istiyorum.",
+    ornekServis:  "Merhaba, sitenizdeki teknik servis örneğini gördüm. İşletmem için ücretsiz ana sayfa taslağı istiyorum."
+  };
+
+  function waLink(key){
+    var text = MESAJLAR[key] || MESAJLAR.taslak;
+    return "https://wa.me/" + numara + "?text=" + encodeURIComponent(text);
+  }
+  function setWa(el, key){ el.setAttribute("data-wa", key); el.href = waLink(key); }
+
+  /* Marka ve ad */
+  document.querySelectorAll("[data-ayar]").forEach(function(el){
+    var v = A[el.getAttribute("data-ayar")];
+    if (v) el.textContent = v;
+  });
+
+  /* Tüm WhatsApp düğmeleri */
+  document.querySelectorAll("[data-wa]").forEach(function(el){ setWa(el, el.getAttribute("data-wa")); });
+
+  /* Görünen numara */
+  function formatNo(n){
+    if (n.length === 12 && n.indexOf("90") === 0) return "+90 " + n.slice(2,5) + " " + n.slice(5,8) + " " + n.slice(8,10) + " " + n.slice(10);
+    return "+" + n;
+  }
+  var waText = document.getElementById("waText");
+  waText.textContent = formatNo(numara);
+  waText.href = "https://wa.me/" + numara;
+
+  /* E-posta (boşsa gizli) */
+  var mailRow = document.getElementById("mailRow");
+  if (eposta){
+    var mt = document.getElementById("mailText");
+    mt.textContent = eposta;
+    mt.href = "mailto:" + eposta;
+    mailRow.hidden = false;
+  }
+
+  /* Kopyala düğmeleri */
+  document.querySelectorAll("[data-copy]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var target = btn.getAttribute("data-copy") === "wa" ? waText : document.getElementById("mailText");
+      var val = btn.getAttribute("data-copy") === "wa" ? "+" + numara : eposta;
+      function done(){ btn.textContent = "Kopyalandı"; setTimeout(function(){ btn.textContent = "Kopyala"; }, 1800); }
+      function fallback(){
+        var r = document.createRange(); r.selectNodeContents(target);
+        var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+        btn.textContent = "Seçildi, kopyalayın";
+        setTimeout(function(){ btn.textContent = "Kopyala"; }, 2200);
+      }
+      try {
+        navigator.clipboard.writeText(val).then(done, fallback);
+      } catch(e){ fallback(); }
+    });
+  });
+
+  /* İhtiyaç seçimi */
+  var preview = document.getElementById("msgPreview");
+  var sendBtn = document.getElementById("sendBtn");
+  var sub = document.getElementById("subchoices");
+  var subKey = "web";
+  function currentKey(){
+    var c = document.querySelector('input[name="ihtiyac"]:checked');
+    var k = c ? c.value : "taslak";
+    return k === "web" ? subKey : k;
+  }
+  function refresh(){
+    var c = document.querySelector('input[name="ihtiyac"]:checked');
+    sub.hidden = !(c && c.value === "web");
+    var k = currentKey();
+    preview.textContent = MESAJLAR[k];
+    setWa(sendBtn, k);
+  }
+  document.querySelectorAll('input[name="ihtiyac"]').forEach(function(r){ r.addEventListener("change", refresh); });
+  sub.querySelectorAll("button").forEach(function(b){
+    b.addEventListener("click", function(){
+      subKey = b.getAttribute("data-sub");
+      sub.querySelectorAll("button").forEach(function(x){ x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+      refresh();
+    });
+  });
+  refresh();
+
+  /* Örnek tasarımlar */
+  document.querySelectorAll(".ex").forEach(function(card){
+    var tpl = document.getElementById("mock-" + card.getAttribute("data-mock"));
+    card.querySelector(".mock-slot").appendChild(tpl.content.cloneNode(true));
+    card.querySelector(".mock").setAttribute("aria-hidden", "true");
+  });
+  var dlg = document.getElementById("previewDialog");
+  var dlgMock = document.getElementById("dlgMock");
+  var lastCard = null;
+  function openPreview(card){
+    lastCard = card;
+    document.getElementById("dlgTitle").textContent = "Örnek tasarım: " + card.getAttribute("data-title");
+    document.getElementById("dlgDesc").textContent = card.getAttribute("data-desc");
+    dlgMock.innerHTML = "";
+    dlgMock.appendChild(document.getElementById("mock-" + card.getAttribute("data-mock")).content.cloneNode(true));
+    setWa(document.getElementById("dlgCta"), card.getAttribute("data-msg"));
+    if (typeof dlg.showModal === "function") dlg.showModal(); else dlg.setAttribute("open", "");
+    dlg.querySelector(".dlg-body").scrollTop = 0;
+  }
+  function closePreview(){
+    if (typeof dlg.close === "function") dlg.close(); else dlg.removeAttribute("open");
+  }
+  dlg.addEventListener("close", function(){ if (lastCard) lastCard.focus(); });
+  document.querySelectorAll(".ex").forEach(function(card){
+    card.addEventListener("click", function(){ openPreview(card); });
+  });
+  document.getElementById("dlgClose").addEventListener("click", closePreview);
+  dlg.addEventListener("click", function(e){ if (e.target === dlg) closePreview(); });
+
+  /* Mobil sabit düğme: iletişim bölümünde gizlenir */
+  var cta = document.getElementById("mobileCta");
+  var contact = document.getElementById("iletisim");
+  if ("IntersectionObserver" in window){
+    new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ cta.classList.toggle("is-hidden", en.isIntersecting); });
+    }, {threshold: 0.05}).observe(contact);
+  }
+})();
+</script>
+</body>
+</html>
