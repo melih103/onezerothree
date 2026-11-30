@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /taslak/
+Disallow: /taslaklar/
 
 Sitemap: https://onezerothree.digital/sitemap.xml

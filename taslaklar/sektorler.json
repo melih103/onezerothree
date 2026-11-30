@@ -1,0 +1,88 @@
+{
+  "klinik": {
+    "etiket": "Klinik",
+    "renkler": { "zemin": "#F5F9F9", "yuzey": "#FFFFFF", "metin": "#10313A", "metin2": "#4D6670", "vurgu": "#0F7C7A", "vurguKoyu": "#0B5E5C", "vurguAcik": "#DDF0EF", "cizgi": "#D9E6E7" },
+    "fontlar": { "baslik": "Manrope", "govde": "Manrope", "link": "family=Manrope:wght@400;500;600;700;800" },
+    "cta": "ara",
+    "ctaMetni": "Randevu için arayın",
+    "heroBaslik": "Muayene ve tedavi için randevunuzu kolayca alın",
+    "heroMetin": "Hizmetlerimizi, çalışma saatlerimizi ve nasıl ulaşacağınızı bu sayfada bulabilirsiniz.",
+    "hizmetBaslik": "Hizmetlerimiz",
+    "hizmetler": [
+      { "ad": "Muayene", "aciklama": "İlk görüşmede şikâyetinizi dinliyor ve gerekli değerlendirmeyi yapıyoruz." },
+      { "ad": "Tedavi planlaması", "aciklama": "Değerlendirme sonrasında size uygun tedavi seçeneklerini açıklıyoruz." },
+      { "ad": "Kontrol ve takip", "aciklama": "Tedavi sürecinde düzenli kontrollerle durumunuzu takip ediyoruz." }
+    ],
+    "adimlar": ["Telefonla randevu alın", "Muayene ve değerlendirme", "Tedavi ve kontrol"],
+    "hakkinda": "Kliniğimizde hastalarımıza muayeneden kontrole kadar her aşamada bilgi vererek ilerliyoruz."
+  },
+  "diyetisyen": {
+    "etiket": "Diyetisyen",
+    "renkler": { "zemin": "#FAF7F2", "yuzey": "#FFFFFF", "metin": "#2C3A2E", "metin2": "#5E6B5F", "vurgu": "#4F7A52", "vurguKoyu": "#3B5E3E", "vurguAcik": "#E6EFE2", "cizgi": "#E5E0D6" },
+    "fontlar": { "baslik": "Fraunces", "govde": "Nunito Sans", "link": "family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito+Sans:wght@400;600;700" },
+    "cta": "whatsapp",
+    "ctaMetni": "WhatsApp'tan randevu alın",
+    "heroBaslik": "Size uygun, sürdürülebilir bir beslenme düzeni",
+    "heroMetin": "Yaşam tarzınıza ve hedeflerinize göre beslenme programı hazırlıyor, süreç boyunca sizi takip ediyorum.",
+    "hizmetBaslik": "Danışmanlık alanları",
+    "hizmetler": [
+      { "ad": "Kişiye özel beslenme programı", "aciklama": "Alışkanlıklarınıza ve günlük düzeninize uygun bir program hazırlıyorum." },
+      { "ad": "Online danışmanlık", "aciklama": "Görüşmeleri görüntülü olarak yapıyor, takibi mesajla sürdürüyoruz." },
+      { "ad": "Kontrol görüşmeleri", "aciklama": "Düzenli görüşmelerle programı ihtiyacınıza göre güncelliyoruz." }
+    ],
+    "adimlar": ["İlk görüşme ve ölçümler", "Size özel program", "Düzenli kontroller"],
+    "hakkinda": "Danışanlarımla birlikte, günlük hayata uyum sağlayan ve uzun süre devam ettirilebilecek beslenme alışkanlıkları üzerine çalışıyorum."
+  },
+  "avukat": {
+    "etiket": "Avukat",
+    "renkler": { "zemin": "#F6F5F2", "yuzey": "#FFFFFF", "metin": "#1C2230", "metin2": "#555B68", "vurgu": "#6B2737", "vurguKoyu": "#521C29", "vurguAcik": "#F1E6E8", "cizgi": "#E2DFD8" },
+    "fontlar": { "baslik": "Source Serif 4", "govde": "Inter", "link": "family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600" },
+    "cta": "ara",
+    "ctaMetni": "Büroyu arayın",
+    "heroBaslik": "Hukuki süreçlerinizde bilgi ve iletişim",
+    "heroMetin": "Çalışma alanlarımızı, büro adresimizi ve iletişim bilgilerimizi bu sayfada bulabilirsiniz.",
+    "hizmetBaslik": "Çalışma alanları",
+    "hizmetler": [
+      { "ad": "Aile hukuku", "aciklama": "Boşanma, velayet ve nafaka süreçleri." },
+      { "ad": "İş hukuku", "aciklama": "İşçi ve işveren uyuşmazlıkları, iş sözleşmeleri." },
+      { "ad": "Ticaret hukuku", "aciklama": "Şirket işlemleri ve ticari sözleşmeler." }
+    ],
+    "adimlar": ["Ön görüşme için randevu", "Dosyanın değerlendirilmesi", "Sürecin yürütülmesi"],
+    "hakkinda": "Büromuz, müvekkillerine süreçleri hakkında düzenli bilgi vererek çalışır."
+  },
+  "mali-musavir": {
+    "etiket": "Mali Müşavir",
+    "renkler": { "zemin": "#F4F6F8", "yuzey": "#FFFFFF", "metin": "#18242F", "metin2": "#516170", "vurgu": "#1F6F4A", "vurguKoyu": "#175638", "vurguAcik": "#E1EFE7", "cizgi": "#DCE2E7" },
+    "fontlar": { "baslik": "IBM Plex Sans", "govde": "IBM Plex Sans", "link": "family=IBM+Plex+Sans:wght@400;500;600;700" },
+    "cta": "whatsapp",
+    "ctaMetni": "WhatsApp'tan görüşme talep edin",
+    "heroBaslik": "Muhasebe ve vergi işlemlerinizi düzenli yürütelim",
+    "heroMetin": "Defter, beyanname ve bordro işlemlerinizde zamanında ve düzenli çalışıyoruz.",
+    "hizmetBaslik": "Hizmetlerimiz",
+    "hizmetler": [
+      { "ad": "Defter ve beyanname işlemleri", "aciklama": "Defter tutma ve aylık, yıllık beyannamelerin hazırlanması." },
+      { "ad": "Şirket kuruluşu", "aciklama": "Şahıs ve sermaye şirketi kuruluş işlemleri." },
+      { "ad": "Bordro ve SGK işlemleri", "aciklama": "Personel bordroları ve SGK bildirimleri." },
+      { "ad": "Vergi danışmanlığı", "aciklama": "Vergi yükümlülükleriniz hakkında bilgilendirme." }
+    ],
+    "adimlar": ["İlk görüşme", "Evrakların teslimi", "Düzenli takip ve raporlama"],
+    "hakkinda": "İşletmelerin muhasebe ve vergi işlemlerini düzenli ve zamanında yürütüyoruz."
+  },
+  "genel": {
+    "etiket": "İşletme",
+    "renkler": { "zemin": "#F7F5F0", "yuzey": "#FFFFFF", "metin": "#14213D", "metin2": "#4B5672", "vurgu": "#1D5A42", "vurguKoyu": "#15452F", "vurguAcik": "#E3EDE6", "cizgi": "#E3DFD5" },
+    "fontlar": { "baslik": "Bricolage Grotesque", "govde": "Figtree", "link": "family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Figtree:wght@400;500;600" },
+    "cta": "whatsapp",
+    "ctaMetni": "WhatsApp'tan yazın",
+    "heroBaslik": "Hizmetlerimiz, konumumuz ve iletişim bilgilerimiz",
+    "heroMetin": "Ne yaptığımızı ve bize nasıl ulaşabileceğinizi bu sayfada bulabilirsiniz.",
+    "hizmetBaslik": "Hizmetlerimiz",
+    "hizmetler": [
+      { "ad": "Hizmet 1", "aciklama": "Kısa açıklama." },
+      { "ad": "Hizmet 2", "aciklama": "Kısa açıklama." },
+      { "ad": "Hizmet 3", "aciklama": "Kısa açıklama." }
+    ],
+    "adimlar": ["Bize ulaşın", "İhtiyacınızı konuşalım", "Hizmeti planlayalım"],
+    "hakkinda": "İşletmemiz hakkında kısa bir tanıtım metni."
+  }
+}
