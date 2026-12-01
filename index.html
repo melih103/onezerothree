@@ -366,6 +366,16 @@ dialog.preview[open]{display:flex;flex-direction:column}
 .dlg-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 22px;border-top:1px solid var(--line)}
 .dlg-foot p{font-size:.9rem;color:var(--ink-2);flex:1 1 240px}
 
+/* Sektör bağlantıları */
+.sektor-satiri{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.sektor-satiri a{display:grid;gap:4px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;text-decoration:none;transition:border-color .15s, transform .15s}
+.sektor-satiri a:hover{border-color:var(--green);transform:translateY(-2px)}
+.sektor-satiri b{font-family:var(--font-display);font-size:1.15rem}
+.sektor-satiri b::after{content:" →";color:var(--green)}
+.sektor-satiri span{color:var(--ink-2);font-size:.92rem}
+@media (max-width:900px){.sektor-satiri{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.sektor-satiri{grid-template-columns:1fr}}
+
 /* Süreç */
 .steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3, minmax(0,1fr));gap:20px;counter-reset:s}
 .steps li{counter-increment:s;padding:26px;border-radius:var(--radius);background:var(--surface);border:1px solid var(--line);display:grid;gap:10px;align-content:start}
@@ -416,8 +426,15 @@ dialog.preview[open]{display:flex;flex-direction:column}
 @media (max-width: 900px){.contact{grid-template-columns:1fr}}
 @media (max-width: 520px){.choices{grid-template-columns:1fr}}
 
-footer{background:var(--navy-band);color:#9AA5BC;border-top:1px solid rgba(247,245,240,.12);font-size:.88rem}
-footer .wrap{padding-block:24px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer.alt{background:var(--navy-band);color:#9AA5BC;border-top:1px solid rgba(247,245,240,.12);font-size:.92rem}
+.alt-izgara{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:28px;padding-block:40px 28px}
+.alt-izgara > *{display:flex;flex-direction:column;gap:8px;min-width:0}
+.alt-izgara b{color:var(--on-dark);font-family:var(--font-display);font-size:1rem;margin-bottom:4px}
+.alt-izgara a{color:#C9D0DE;text-decoration:none;min-height:28px;display:inline-flex;align-items:center;word-break:break-word}
+.alt-izgara a:hover{color:#fff;text-decoration:underline}
+.alt-son{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:18px 24px;border-top:1px solid rgba(247,245,240,.12)}
+@media (max-width:860px){.alt-izgara{grid-template-columns:1fr 1fr}.alt-marka{grid-column:1/-1}}
+@media (max-width:480px){.alt-izgara{grid-template-columns:1fr}}
 
 /* Mobil sabit düğme */
 .mobile-cta{display:none}
@@ -427,7 +444,7 @@ footer .wrap{padding-block:24px;display:flex;justify-content:space-between;gap:1
     padding:10px max(16px, env(safe-area-inset-right, 0px)) calc(10px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px));
     transition:transform .25s}
   .mobile-cta.is-hidden{transform:translateY(110%)}
-  footer .wrap{padding-bottom:96px}
+  .alt-son{padding-bottom:96px}
   .top .btn span.long{display:none}
 }
 @media (min-width: 761px){.top .btn span.short{display:none}}
@@ -445,7 +462,8 @@ footer .wrap{padding-block:24px;display:flex;justify-content:space-between;gap:1
       <a href="#hizmetler">Hizmetler</a>
       <a href="#fiyatlar">Fiyatlar</a>
       <a href="#ornekler">Örnekler</a>
-      <a href="#surec">Süreç</a>
+      <a href="/web-sitesi/">Sektörler</a>
+      <a href="/rehber/">Rehber</a>
     </nav>
     <a class="btn" href="#iletisim"><span class="long">Teklif al</span><span class="short">İletişim</span></a>
   </div>
@@ -748,6 +766,23 @@ footer .wrap{padding-block:24px;display:flex;justify-content:space-between;gap:1
   </div>
 </dialog>
 
+<!-- SEKTÖRLER -->
+<section class="section" id="sektorler" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Sektörünüze göre</p>
+      <h2>Müşterinizin sitede aradığı şey sektöre göre değişir</h2>
+      <p>Sık çalıştığım sektörler için neleri öne çıkardığımı ve canlı örnek tasarımları ayrı sayfalarda anlattım.</p>
+    </div>
+    <div class="sektor-satiri">
+      <a href="/web-sitesi/klinik/"><b>Klinik</b><span>Telefonla randevu, hizmetler, çalışma saatleri</span></a>
+      <a href="/web-sitesi/diyetisyen/"><b>Diyetisyen</b><span>Danışmanlık alanları, WhatsApp'tan randevu</span></a>
+      <a href="/web-sitesi/avukat/"><b>Avukat</b><span>Bilgilendirici, meslek kurallarına uygun içerik</span></a>
+      <a href="/web-sitesi/mali-musavir/"><b>Mali müşavir</b><span>Hizmet listesi, görüşme talebi</span></a>
+    </div>
+  </div>
+</section>
+
 <!-- 5. SÜREÇ -->
 <section class="section" id="surec" style="padding-top:0">
   <div class="wrap">
@@ -840,12 +875,38 @@ footer .wrap{padding-block:24px;display:flex;justify-content:space-between;gap:1
 
 </main>
 
-<footer>
-  <div class="wrap">
-    <span><b data-ayar="markaAdi">OneZeroThree Studio</b> · <span data-ayar="slogan">Tasarım ve Yazılım Stüdyosu</span></span>
-    <span><span data-ayar="adSoyad">Melih Kerem Bayram</span> · Web sitesi, sosyal medya yönetimi ve SEO</span>
+<!--ALTBILGI-->
+<footer class="alt">
+  <div class="wrap alt-izgara">
+    <div class="alt-marka">
+      <b>OneZeroThree Studio</b>
+      <span>Tasarım ve Yazılım Stüdyosu · Melih Kerem Bayram</span>
+      <span>Web sitesi kurulumu, sosyal medya yönetimi ve SEO</span>
+      <a href="https://wa.me/905348353569?text=Merhaba%2C%20hizmetleriniz%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp: 0534 835 35 69</a>
+      <a href="mailto:contact@onezerothree.digital">contact@onezerothree.digital</a>
+    </div>
+    <nav aria-label="Sektörler"><b>Sektörlere göre web sitesi</b>
+      <a href="/web-sitesi/klinik/">Klinik</a>
+      <a href="/web-sitesi/diyetisyen/">Diyetisyen</a>
+      <a href="/web-sitesi/avukat/">Avukat</a>
+      <a href="/web-sitesi/mali-musavir/">Mali müşavir</a>
+    </nav>
+    <nav aria-label="Rehber"><b>Rehber</b>
+      <a href="/rehber/web-sitesi-yaptirmak-ne-kadar/">Web sitesi fiyatları</a>
+      <a href="/rehber/google-isletme-profili-nasil-acilir/">Google İşletme Profili</a>
+      <a href="/rehber/isletme-web-sitesinde-olmasi-gerekenler/">Sitede olması gerekenler</a>
+      <a href="/rehber/">Tüm yazılar</a>
+    </nav>
+    <nav aria-label="Site"><b>Site</b>
+      <a href="/#hizmetler">Hizmetler</a>
+      <a href="/#fiyatlar">Fiyatlar</a>
+      <a href="/#ornekler">Örnek tasarımlar</a>
+      <a href="/#iletisim">İletişim</a>
+    </nav>
   </div>
+  <div class="wrap alt-son"><span>© 2026 OneZeroThree Studio</span><span>onezerothree.digital</span></div>
 </footer>
+<!--/ALTBILGI-->
 
 <div class="mobile-cta" id="mobileCta">
   <a class="btn btn--block" data-wa="taslak" href="#iletisim" target="_blank" rel="noopener">Ücretsiz site taslağımı iste</a>
